@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+<div class="container-fluid">
+    <div class="row">
+        <!-- Боковое меню - 2/12 -->
+        <div class="col-2 p-0">
+            <nav class="navbar navbar-dark bg-dark flex-column align-items-start vh-100">
+                <div class="container-fluid h-100">
+                    <a class="navbar-brand mb-4" href="#">Меню</a>
+
+                    <div class="navbar-collapse w-100 h-100">
+                        <ul class="navbar-nav flex-column w-100">
+                            <li class="nav-item">
+                                <a class="nav-link active bg-primary text-white" aria-current="page" href="#">Главная</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Категории</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Заказы</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Пользователь
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Основной контент - 10/12 -->
+        <div class="col-10">
+            <div class="min-vh-100 pt-4">
+                <div class="container">
+                    <h1 class="text-center p-3">Каталог</h1>
+
+                    <!-- Первый ряд карточек -->
+                    <div class="row justify-content-center">
+                        <!-- Пустая колонка слева -->
+                        <div class="col-md-1"></div>
+
+                        <!-- Карточка 1 -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body d-flex flex-column p-0">
+                                    <!-- Черная область с названием (занимает половину карточки) -->
+                                    <div class="bg-dark text-white text-center d-flex align-items-center justify-content-center" style="height: 50%; min-height: 150px;">
+                                        <h5 class="card-title mb-0">Товар 1</h5>
+                                    </div>
+
+                                    <!-- Основной контент -->
+                                    <div class="p-3 flex-grow-1">
+                                        <p class="card-text">Описание товара 1...</p>
+                                    </div>
+
+                                    <!-- Кнопки и текст на одном уровне -->
+                                    <div class="p-3 border-top d-flex justify-content-between align-items-center">
+                                        <div class="btn-group" role="group">
+                                            <button type="button" class="btn btn-outline-dark">Left</button>
+                                            <button type="button" class="btn btn-outline-dark">Middle</button>
+                                        </div>
+                                        <span class="text-muted small">8min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Пустая колонка между карточками -->
+                        <div class="col-md-2"></div>
+
+                        <!-- Карточка 2 -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body d-flex flex-column p-0">
+                                    <!-- Черная область с названием (занимает половину карточки) -->
+                                    <div class="bg-dark text-white text-center d-flex align-items-center justify-content-center" style="height: 50%; min-height: 150px;">
+                                        <h5 class="card-title mb-0">Товар 2</h5>
+                                    </div>
+
+                                    <!-- Основной контент -->
+                                    <div class="p-3 flex-grow-1">
+                                        <p class="card-text">Описание товара 2...</p>
+                                    </div>
+
+                                    <!-- Кнопки и текст на одном уровне -->
+                                    <div class="p-3 border-top d-flex justify-content-between align-items-center">
+                                        <div class="btn-group" role="group">
+                                            <button type="button" class="btn btn-outline-dark">Left</button>
+                                            <button type="button" class="btn btn-outline-dark">Middle</button>
+                                        </div>
+                                        <span class="text-muted small">8min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Пустая колонка справа -->
+                        <div class="col-md-1"></div>
+                    </div>
+
+                    <!-- Второй ряд карточек -->
+                    <div class="row justify-content-center mt-4">
+                        <!-- Пустая колонка слева -->
+                        <div class="col-md-1"></div>
+
+                        <!-- Карточка 3 -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body d-flex flex-column p-0">
+                                    <!-- Черная область с названием (занимает половину карточки) -->
+                                    <div class="bg-dark text-white text-center d-flex align-items-center justify-content-center" style="height: 50%; min-height: 150px;">
+                                        <h5 class="card-title mb-0">Товар 3</h5>
+                                    </div>
+
+                                    <!-- Основной контент -->
+                                    <div class="p-3 flex-grow-1">
+                                        <p class="card-text">Описание товара 3...</p>
+                                    </div>
+
+                                    <!-- Кнопки и текст на одном уровне -->
+                                    <div class="p-3 border-top d-flex justify-content-between align-items-center">
+                                        <div class="btn-group" role="group">
+                                            <button type="button" class="btn btn-outline-dark">Left</button>
+                                            <button type="button" class="btn btn-outline-dark">Middle</button>
+                                        </div>
+                                        <span class="text-muted small">8min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Пустая колонка между карточками -->
+                        <div class="col-md-2"></div>
+
+                        <!-- Карточка 4 -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body d-flex flex-column p-0">
+                                    <!-- Черная область с названием (занимает половину карточки) -->
+                                    <div class="bg-dark text-white text-center d-flex align-items-center justify-content-center" style="height: 50%; min-height: 150px;">
+                                        <h5 class="card-title mb-0">Товар 4</h5>
+                                    </div>
+
+                                    <!-- Основной контент -->
+                                    <div class="p-3 flex-grow-1">
+                                        <p class="card-text">Описание товара 4...</p>
+                                    </div>
+
+                                    <!-- Кнопки и текст на одном уровне -->
+                                    <div class="p-3 border-top d-flex justify-content-between align-items-center">
+                                        <div class="btn-group" role="group">
+                                            <button type="button" class="btn btn-outline-dark">Left</button>
+                                            <button type="button" class="btn btn-outline-dark">Middle</button>
+                                        </div>
+                                        <span class="text-muted small">8min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Пустая колонка справа -->
+                        <div class="col-md-1"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
